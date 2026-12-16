@@ -90,16 +90,21 @@ class AiClient
             );
         }
 
-        if (($this->config['strategy'] ?? 'round_robin') === 'round_robin' && count($names) > 1) {
+        // Backup-only providers never take a regular turn.
+        [$primary, $fallback] = collect($names)->partition(fn ($name) => ! ($this->config['providers'][$name]['fallback'] ?? false));
+        $primary = $primary->values()->all();
+
+        if (($this->config['strategy'] ?? 'round_robin') === 'round_robin' && count($primary) > 1) {
             Cache::add('ai:round_robin', 0);
-            $offset = ((int) Cache::increment('ai:round_robin') - 1) % count($names);
-            $names = [...array_slice($names, $offset), ...array_slice($names, 0, $offset)];
+            $offset = ((int) Cache::increment('ai:round_robin') - 1) % count($primary);
+            $primary = [...array_slice($primary, $offset), ...array_slice($primary, 0, $offset)];
         }
 
         // Providers that are cooling down go last: still tried if nothing else works.
-        [$ready, $cooling] = collect($names)->partition(fn ($name) => ! Cache::has($this->cooldownKey($name)));
+        $resting = fn ($name) => Cache::has($this->cooldownKey($name));
+        $ordered = collect([...$primary, ...$fallback->values()->all()]);
 
-        return [...$ready->values(), ...$cooling->values()];
+        return [...$ordered->reject($resting)->values(), ...$ordered->filter($resting)->values()];
     }
 
     private function send(string $name, string $system, string $user, bool $jsonMode = true): string
@@ -124,7 +129,7 @@ class AiClient
             $response = Http::withToken($provider['key'])
                 ->acceptJson()
                 ->connectTimeout(15)
-                ->timeout($this->config['timeout'] ?? 120)
+                ->timeout($provider['timeout'] ?? $this->config['timeout'] ?? 90)
                 ->withHeaders($name === 'openrouter' ? ['X-Title' => config('app.name')] : [])
                 ->post(rtrim($provider['base_url'], '/').'/chat/completions', $payload);
         } catch (ConnectionException $e) {

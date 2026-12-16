@@ -40,6 +40,9 @@ return [
             // "openrouter/free" routes to whichever free model is live; keeps it at $0.
             'model' => env('OPENROUTER_MODEL', 'openrouter/free'),
             'json_mode' => false,
+            // Free models here can be slow and are capped at ~50 requests/day: backup only.
+            'fallback' => true,
+            'timeout' => 60,
         ],
         'mistral' => [
             'label' => 'Mistral',
@@ -47,14 +50,17 @@ return [
             'key' => env('MISTRAL_API_KEY'),
             'model' => env('MISTRAL_MODEL', 'mistral-small-latest'),
             'json_mode' => true,
+            // Its API now needs a paid subscription; kept as a backup in case you add one.
+            'fallback' => true,
         ],
     ],
 
     // Order providers are tried in. Unknown names are ignored.
     'order' => array_values(array_filter(array_map('trim', explode(',', (string) env('AI_PROVIDER_ORDER', 'groq,gemini,openrouter,mistral'))))),
 
-    // round_robin: spread calls across providers to stretch every free quota.
+    // round_robin: spread calls across the primary providers to stretch every free quota.
     // failover: always start with the first provider, only move on when it fails.
+    // Either way, providers marked 'fallback' are only tried after every primary one fails.
     'strategy' => env('AI_ROTATION', 'round_robin'),
 
     // How long a provider sits out after a failure, when it does not send Retry-After.
@@ -62,7 +68,8 @@ return [
     // Longer cooldown for "out of credits / daily quota" style failures.
     'quota_cooldown_seconds' => (int) env('AI_QUOTA_COOLDOWN_SECONDS', 3600),
 
-    'timeout' => (int) env('AI_TIMEOUT', 120),
+    // Seconds to wait for one reply (a provider's own 'timeout' overrides this).
+    'timeout' => (int) env('AI_TIMEOUT', 90),
     'temperature' => 0.2,
 
     // Transcripts longer than this are condensed chunk by chunk first, which keeps
