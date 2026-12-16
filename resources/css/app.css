@@ -1,0 +1,168 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/archivo/wdth.css';
+
+@source '../js/**/*.{js,jsx}';
+@source '../views/**/*.blade.php';
+
+/*
+ * Listings Page: newsprint ground, ink, hairline rules, one spot yellow,
+ * one ink per result source. Components use these semantic names only.
+ */
+@theme {
+    --font-sans: 'Archivo Variable', ui-sans-serif, system-ui, sans-serif;
+
+    --color-paper: #ecebe6;   /* page ground: newsprint */
+    --color-paper-2: #e2e1da; /* second layer: slips, side columns, thumb wells */
+    --color-sheet: #f7f6f2;   /* fields */
+    --color-ink: #17171a;
+    --color-ink-2: #48473f;
+    --color-ink-3: #636158;
+    --color-rule: #b9b7ae;
+    --color-pick: #ffd21f;    /* spot yellow: top pick, selection, focus fill */
+    --color-lib: #2346c8;     /* library ink */
+    --color-yt: #0c6e51;      /* YouTube ink */
+    --color-danger: #a8201a;
+    --color-warn: #7a5100;
+
+    --text-2xs: 0.6875rem;
+    --text-2xs--line-height: 1rem;
+
+    --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Night edition: same sheet, inverted. Follows the OS unless forced. */
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light']) {
+        --color-paper: #141413;
+        --color-paper-2: #1d1d1b;
+        --color-sheet: #222220;
+        --color-ink: #ebe9e1;
+        --color-ink-2: #bcb9af;
+        --color-ink-3: #959288;
+        --color-rule: #3d3c37;
+        --color-lib: #94a9ff;
+        --color-yt: #55c99f;
+        --color-danger: #ff8f85;
+        --color-warn: #f2c14e;
+    }
+}
+:root[data-theme='dark'] {
+    --color-paper: #141413;
+    --color-paper-2: #1d1d1b;
+    --color-sheet: #222220;
+    --color-ink: #ebe9e1;
+    --color-ink-2: #bcb9af;
+    --color-ink-3: #959288;
+    --color-rule: #3d3c37;
+    --color-lib: #94a9ff;
+    --color-yt: #55c99f;
+    --color-danger: #ff8f85;
+    --color-warn: #f2c14e;
+}
+
+/* Condensed listing face and the wide-tracked caps used for labels. */
+@utility cond {
+    font-stretch: 72%;
+}
+@utility cond-tight {
+    font-stretch: 62%;
+}
+@utility caps {
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-stretch: 85%;
+}
+@utility nums {
+    font-variant-numeric: tabular-nums lining-nums;
+}
+
+@layer base {
+    html {
+        background: var(--color-paper);
+        color: var(--color-ink);
+        font-size: 15px;
+        -webkit-font-smoothing: antialiased;
+        scrollbar-color: var(--color-rule) var(--color-paper);
+        accent-color: var(--color-ink);
+    }
+    body {
+        background: var(--color-paper);
+        font-family: var(--font-sans);
+        line-height: 1.45;
+        caret-color: var(--color-lib);
+    }
+    ::selection {
+        background: var(--color-pick);
+        color: #17171a;
+    }
+    a {
+        text-underline-offset: 0.18em;
+        text-decoration-thickness: 1px;
+    }
+    :focus-visible {
+        outline: 2px solid var(--color-lib);
+        outline-offset: 2px;
+    }
+    h1, h2, h3 {
+        text-wrap: balance;
+    }
+    input::placeholder,
+    textarea::placeholder {
+        color: var(--color-ink-3);
+    }
+}
+
+/*
+ * The one authored motion: when a listing block first fills, a spot-yellow
+ * roller band sweeps each row like ink going down. Content is visible
+ * throughout; the band is the only thing that moves.
+ */
+@keyframes ink-roller {
+    0% { transform: scaleX(0); transform-origin: left; }
+    45% { transform: scaleX(1); transform-origin: left; }
+    46% { transform: scaleX(1); transform-origin: right; }
+    100% { transform: scaleX(0); transform-origin: right; }
+}
+.print-in {
+    position: relative;
+}
+.print-in::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--color-pick);
+    mix-blend-mode: multiply;
+    opacity: 0.55;
+    transform: scaleX(0);
+    pointer-events: none;
+    animation: ink-roller 640ms var(--ease-out-expo) both;
+    animation-delay: calc(var(--row, 0) * 45ms);
+}
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light']) .print-in::after {
+        mix-blend-mode: normal;
+        opacity: 0.18;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .print-in::after {
+        animation: none;
+        display: none;
+    }
+}
+
+/* Skeleton rows while a step is running. */
+@keyframes sheen {
+    from { background-position: 100% 0; }
+    to { background-position: -100% 0; }
+}
+.skeleton {
+    background: linear-gradient(90deg, var(--color-paper-2) 30%, var(--color-sheet) 50%, var(--color-paper-2) 70%);
+    background-size: 200% 100%;
+    animation: sheen 1.4s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+    .skeleton {
+        animation: none;
+    }
+}

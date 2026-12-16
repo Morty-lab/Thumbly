@@ -1,0 +1,447 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T18:12:11+00:00",
+  "title": "Design System: Transcript App",
+  "extensions": {
+    "colorMeta": {
+      "newsprint": {
+        "role": "neutral",
+        "displayName": "Newsprint",
+        "canonical": "#ecebe6",
+        "oklch": "oklch(93.9% 0.007 97.4)",
+        "tonalRamp": [
+          "oklch(15% 0.007 97.4)",
+          "oklch(26% 0.007 97.4)",
+          "oklch(38% 0.007 97.4)",
+          "oklch(50% 0.007 97.4)",
+          "oklch(62% 0.007 97.4)",
+          "oklch(74% 0.007 97.4)",
+          "oklch(85% 0.007 97.4)",
+          "oklch(95% 0.007 97.4)"
+        ],
+        "nightEdition": "#141413"
+      },
+      "newsprint-shade": {
+        "role": "neutral",
+        "displayName": "Newsprint Shade",
+        "canonical": "#e2e1da",
+        "oklch": "oklch(90.9% 0.009 100.0)",
+        "tonalRamp": [
+          "oklch(15% 0.009 100.0)",
+          "oklch(26% 0.009 100.0)",
+          "oklch(38% 0.009 100.0)",
+          "oklch(50% 0.009 100.0)",
+          "oklch(62% 0.009 100.0)",
+          "oklch(74% 0.009 100.0)",
+          "oklch(85% 0.009 100.0)",
+          "oklch(95% 0.009 100.0)"
+        ],
+        "nightEdition": "#1d1d1b"
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Sheet",
+        "canonical": "#f7f6f2",
+        "oklch": "oklch(97.3% 0.005 95.1)",
+        "tonalRamp": [
+          "oklch(15% 0.005 95.1)",
+          "oklch(26% 0.005 95.1)",
+          "oklch(38% 0.005 95.1)",
+          "oklch(50% 0.005 95.1)",
+          "oklch(62% 0.005 95.1)",
+          "oklch(74% 0.005 95.1)",
+          "oklch(85% 0.005 95.1)",
+          "oklch(95% 0.005 95.1)"
+        ],
+        "nightEdition": "#222220"
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Press Ink",
+        "canonical": "#17171a",
+        "oklch": "oklch(20.6% 0.006 285.9)",
+        "tonalRamp": [
+          "oklch(15% 0.006 285.9)",
+          "oklch(26% 0.006 285.9)",
+          "oklch(38% 0.006 285.9)",
+          "oklch(50% 0.006 285.9)",
+          "oklch(62% 0.006 285.9)",
+          "oklch(74% 0.006 285.9)",
+          "oklch(85% 0.006 285.9)",
+          "oklch(95% 0.006 285.9)"
+        ],
+        "nightEdition": "#ebe9e1"
+      },
+      "ink-mid": {
+        "role": "neutral",
+        "displayName": "Mid Ink",
+        "canonical": "#48473f",
+        "oklch": "oklch(39.6% 0.013 101.1)",
+        "tonalRamp": [
+          "oklch(15% 0.013 101.1)",
+          "oklch(26% 0.013 101.1)",
+          "oklch(38% 0.013 101.1)",
+          "oklch(50% 0.013 101.1)",
+          "oklch(62% 0.013 101.1)",
+          "oklch(74% 0.013 101.1)",
+          "oklch(85% 0.013 101.1)",
+          "oklch(95% 0.013 101.1)"
+        ],
+        "nightEdition": "#bcb9af"
+      },
+      "ink-faint": {
+        "role": "neutral",
+        "displayName": "Faint Ink",
+        "canonical": "#636158",
+        "oklch": "oklch(49.2% 0.014 96.6)",
+        "tonalRamp": [
+          "oklch(15% 0.014 96.6)",
+          "oklch(26% 0.014 96.6)",
+          "oklch(38% 0.014 96.6)",
+          "oklch(50% 0.014 96.6)",
+          "oklch(62% 0.014 96.6)",
+          "oklch(74% 0.014 96.6)",
+          "oklch(85% 0.014 96.6)",
+          "oklch(95% 0.014 96.6)"
+        ],
+        "nightEdition": "#959288"
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#b9b7ae",
+        "oklch": "oklch(77.8% 0.013 96.5)",
+        "tonalRamp": [
+          "oklch(15% 0.013 96.5)",
+          "oklch(26% 0.013 96.5)",
+          "oklch(38% 0.013 96.5)",
+          "oklch(50% 0.013 96.5)",
+          "oklch(62% 0.013 96.5)",
+          "oklch(74% 0.013 96.5)",
+          "oklch(85% 0.013 96.5)",
+          "oklch(95% 0.013 96.5)"
+        ],
+        "nightEdition": "#3d3c37"
+      },
+      "spot-yellow": {
+        "role": "secondary",
+        "displayName": "Spot Yellow",
+        "canonical": "#ffd21f",
+        "oklch": "oklch(87.7% 0.174 92.5)",
+        "tonalRamp": [
+          "oklch(15% 0.174 92.5)",
+          "oklch(26% 0.174 92.5)",
+          "oklch(38% 0.174 92.5)",
+          "oklch(50% 0.174 92.5)",
+          "oklch(62% 0.174 92.5)",
+          "oklch(74% 0.174 92.5)",
+          "oklch(85% 0.174 92.5)",
+          "oklch(95% 0.174 92.5)"
+        ]
+      },
+      "library-blue": {
+        "role": "tertiary",
+        "displayName": "Library Blue",
+        "canonical": "#2346c8",
+        "oklch": "oklch(46.1% 0.205 266.2)",
+        "tonalRamp": [
+          "oklch(15% 0.205 266.2)",
+          "oklch(26% 0.205 266.2)",
+          "oklch(38% 0.205 266.2)",
+          "oklch(50% 0.205 266.2)",
+          "oklch(62% 0.205 266.2)",
+          "oklch(74% 0.205 266.2)",
+          "oklch(85% 0.205 266.2)",
+          "oklch(95% 0.205 266.2)"
+        ],
+        "nightEdition": "#94a9ff"
+      },
+      "youtube-green": {
+        "role": "tertiary",
+        "displayName": "YouTube Green",
+        "canonical": "#0c6e51",
+        "oklch": "oklch(47.9% 0.096 166.3)",
+        "tonalRamp": [
+          "oklch(15% 0.096 166.3)",
+          "oklch(26% 0.096 166.3)",
+          "oklch(38% 0.096 166.3)",
+          "oklch(50% 0.096 166.3)",
+          "oklch(62% 0.096 166.3)",
+          "oklch(74% 0.096 166.3)",
+          "oklch(85% 0.096 166.3)",
+          "oklch(95% 0.096 166.3)"
+        ],
+        "nightEdition": "#55c99f"
+      },
+      "press-red": {
+        "role": "error",
+        "displayName": "Press Red",
+        "canonical": "#a8201a",
+        "oklch": "oklch(47.6% 0.172 28.5)",
+        "tonalRamp": [
+          "oklch(15% 0.172 28.5)",
+          "oklch(26% 0.172 28.5)",
+          "oklch(38% 0.172 28.5)",
+          "oklch(50% 0.172 28.5)",
+          "oklch(62% 0.172 28.5)",
+          "oklch(74% 0.172 28.5)",
+          "oklch(85% 0.172 28.5)",
+          "oklch(95% 0.172 28.5)"
+        ],
+        "nightEdition": "#ff8f85"
+      },
+      "caution-umber": {
+        "role": "warning",
+        "displayName": "Caution Umber",
+        "canonical": "#7a5100",
+        "oklch": "oklch(46.9% 0.099 75.3)",
+        "tonalRamp": [
+          "oklch(15% 0.099 75.3)",
+          "oklch(26% 0.099 75.3)",
+          "oklch(38% 0.099 75.3)",
+          "oklch(50% 0.099 75.3)",
+          "oklch(62% 0.099 75.3)",
+          "oklch(74% 0.099 75.3)",
+          "oklch(85% 0.099 75.3)",
+          "oklch(95% 0.099 75.3)"
+        ],
+        "nightEdition": "#f2c14e"
+      }
+    },
+    "typographyMeta": {
+      "nameplate": {
+        "displayName": "Nameplate",
+        "purpose": "Masthead name only; extra-condensed uppercase."
+      },
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page h1 on analysis, settings and not-found pages."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Submission slip heading and the summary's main topic on the heavy rule."
+      },
+      "section": {
+        "displayName": "Section",
+        "purpose": "Section heads on the 3px ink rule."
+      },
+      "title": {
+        "displayName": "Listing Title",
+        "purpose": "Titles in result rows and recent analyses."
+      },
+      "rank-numeral": {
+        "displayName": "Rank Numeral",
+        "purpose": "Rank column; same cut sets scores."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Row blurbs, notices, facts."
+      },
+      "prose": {
+        "displayName": "Prose",
+        "purpose": "Summary overview at normal width, max 70ch."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Channel/date/views lines, subtitles, hints."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Wide-tracked caps for field labels, score parts, stamps."
+      }
+    },
+    "shadows": [],
+    "rules": [
+      {
+        "name": "masthead-rule",
+        "value": "6px solid ink",
+        "purpose": "Caps the masthead."
+      },
+      {
+        "name": "section-rule",
+        "value": "3px solid ink",
+        "purpose": "Opens every section and the submission slip; active tab bar."
+      },
+      {
+        "name": "hairline",
+        "value": "1px solid rule",
+        "purpose": "Between rows, around fields and cells."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Easing for the ink-roller sweep."
+      },
+      {
+        "name": "ink-roller",
+        "value": "640ms ease-out-expo, 45ms stagger per row",
+        "purpose": "Spot-yellow band sweeps each newly arrived listing row; removed under reduced motion."
+      },
+      {
+        "name": "sheen",
+        "value": "1.4s linear infinite",
+        "purpose": "Skeleton loading rows."
+      },
+      {
+        "name": "state-change",
+        "value": "150ms color transitions",
+        "purpose": "Hover/active on buttons, tabs, fields, rows."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ],
+    "themes": {
+      "night": "Tokens redefined under prefers-color-scheme: dark (unless data-theme='light') and under data-theme='dark'; see colorMeta.*.nightEdition."
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one decisive action per surface: Run analysis, Save.",
+      "html": "<button class=\"ds-btn-primary\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polygon points=\"6 3 20 12 6 21 6 3\"/></svg>Run analysis</button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border:0;border-radius:0;background:var(--color-ink,#17171a);color:var(--color-paper,#ecebe6);font-family:'Archivo Variable',ui-sans-serif,system-ui,sans-serif;font-size:0.8125rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;font-stretch:85%;cursor:pointer;transition:background-color 150ms}.ds-btn-primary:hover{background:color-mix(in srgb,var(--color-ink,#17171a) 85%,transparent)}.ds-btn-primary:focus-visible{outline:2px solid var(--color-lib,#2346c8);outline-offset:2px}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Ink-bordered secondary action such as Run again.",
+      "html": "<button class=\"ds-btn-secondary\">Run again</button>",
+      "css": ".ds-btn-secondary{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border:1px solid var(--color-ink,#17171a);border-radius:0;background:transparent;color:var(--color-ink,#17171a);font-family:'Archivo Variable',ui-sans-serif,system-ui,sans-serif;font-size:0.8125rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;font-stretch:85%;cursor:pointer;transition:background-color 150ms}.ds-btn-secondary:hover{background:var(--color-paper-2,#e2e1da)}.ds-btn-secondary:focus-visible{outline:2px solid var(--color-lib,#2346c8);outline-offset:2px}"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Borderless utility action: Copy summary, Delete, Keep.",
+      "html": "<button class=\"ds-btn-quiet\">Copy summary</button>",
+      "css": ".ds-btn-quiet{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 10px;border:0;border-radius:0;background:transparent;color:var(--color-ink-2,#48473f);font-family:'Archivo Variable',ui-sans-serif,system-ui,sans-serif;font-size:0.8125rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;font-stretch:85%;cursor:pointer;transition:color 150ms,background-color 150ms}.ds-btn-quiet:hover{color:var(--color-ink,#17171a);background:var(--color-paper-2,#e2e1da)}.ds-btn-quiet:focus-visible{outline:2px solid var(--color-lib,#2346c8);outline-offset:2px}"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Confirmed destructive action, shown only after a quiet Delete.",
+      "html": "<button class=\"ds-btn-danger\">Delete analysis</button>",
+      "css": ".ds-btn-danger{display:inline-flex;align-items:center;height:40px;padding:0 16px;border:1px solid var(--color-danger,#a8201a);border-radius:0;background:transparent;color:var(--color-danger,#a8201a);font-family:'Archivo Variable',ui-sans-serif,system-ui,sans-serif;font-size:0.8125rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;font-stretch:85%;cursor:pointer;transition:background-color 150ms,color 150ms}.ds-btn-danger:hover{background:var(--color-danger,#a8201a);color:var(--color-paper,#ecebe6)}.ds-btn-danger:focus-visible{outline:2px solid var(--color-lib,#2346c8);outline-offset:2px}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Caps-labelled field on the Sheet surface.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Working title</span><input class=\"ds-input\" placeholder=\"Leave blank and the AI will title it\"></label>",
+      "css": ".ds-field{display:flex;flex-direction:column;gap:6px;font-family:'Archivo Variable',ui-sans-serif,system-ui,sans-serif}.ds-field-label{font-size:0.6875rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;font-stretch:85%;color:var(--color-ink-2,#48473f)}.ds-input{height:40px;padding:0 12px;border:1px solid var(--color-rule,#b9b7ae);border-radius:0;background:var(--color-sheet,#f7f6f2);color:var(--color-ink,#17171a);font:inherit;font-size:1rem;transition:border-color 150ms}.ds-input::placeholder{color:var(--color-ink-3,#636158)}.ds-input:hover{border-color:var(--color-ink-3,#636158)}.ds-input:focus{border-color:var(--color-ink,#17171a);outline:none}.ds-input:focus-visible{outline:2px solid var(--color-lib,#2346c8);outline-offset:2px}"
+    },
+    {
+      "name": "Masthead Tabs",
+      "kind": "nav",
+      "refersTo": null,
+      "description": "Masthead tab row: caps tabs with a 3px ink bar under the active one.",
+      "html": "<nav class=\"ds-tabs\"><a class=\"ds-tab is-active\" href=\"#\">New analysis</a><a class=\"ds-tab\" href=\"#\">Library</a><a class=\"ds-tab\" href=\"#\">Settings</a></nav>",
+      "css": ".ds-tabs{display:flex;border-top:6px solid var(--color-ink,#17171a);border-bottom:1px solid var(--color-rule,#b9b7ae);font-family:'Archivo Variable',ui-sans-serif,system-ui,sans-serif}.ds-tab{display:block;margin-bottom:-1px;padding:10px 12px;border-bottom:3px solid transparent;color:var(--color-ink-2,#48473f);font-size:0.8125rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;font-stretch:85%;text-decoration:none;transition:color 150ms,border-color 150ms}.ds-tab:first-child{padding-left:0}.ds-tab:hover{color:var(--color-ink,#17171a);border-bottom-color:var(--color-rule,#b9b7ae)}.ds-tab.is-active{color:var(--color-ink,#17171a);border-bottom-color:var(--color-ink,#17171a)}.ds-tab:focus-visible{outline:2px solid var(--color-lib,#2346c8);outline-offset:2px}"
+    },
+    {
+      "name": "Status Stamp",
+      "kind": "chip",
+      "refersTo": null,
+      "description": "Caps status stamps for recent analyses: Done, Running, Failed.",
+      "html": "<span class=\"ds-stamp\">Done</span> <span class=\"ds-stamp ds-stamp-live\">Running</span> <span class=\"ds-stamp ds-stamp-failed\">Failed</span>",
+      "css": ".ds-stamp{display:inline-block;padding:2px 6px;border:1px solid var(--color-rule,#b9b7ae);color:var(--color-ink-2,#48473f);font-family:'Archivo Variable',ui-sans-serif,system-ui,sans-serif;font-size:0.6875rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;font-stretch:85%}.ds-stamp-live{border-color:transparent;background:var(--color-pick,#ffd21f);color:#17171a}.ds-stamp-failed{border-color:transparent;background:var(--color-danger,#a8201a);color:var(--color-paper,#ecebe6)}"
+    },
+    {
+      "name": "Listing Block",
+      "kind": "custom",
+      "refersTo": "channel-bar-library",
+      "description": "Signature: a source-inked header bar over numbered listing rows with rank, thumb, title, blurb, score parts and a boxed score.",
+      "html": "<section class=\"ds-block\"><header class=\"ds-block-bar\"><span>Your library</span><span class=\"ds-nums\">2 ranked</span></header><ol class=\"ds-rows\"><li class=\"ds-row\"><span class=\"ds-rank ds-pick\">1</span><span class=\"ds-thumb\"></span><div><h3 class=\"ds-row-title\">Solar panels explained for first-time buyers</h3><p class=\"ds-meta\">Sequence <span class=\"ds-src\">Home Energy 101</span></p><p class=\"ds-blurb\">Covers the same rooftop basics and the bill savings angle.</p><p class=\"ds-parts\">Topic <b>94</b> &nbsp; Title <b>72</b></p></div><span class=\"ds-score\"><b>86</b>Score</span></li><li class=\"ds-row\"><span class=\"ds-rank\">2</span><span class=\"ds-thumb\"></span><div><h3 class=\"ds-row-title\">Battery storage: is it worth it?</h3><p class=\"ds-meta\">Sequence <span class=\"ds-src\">Home Energy 101</span></p><p class=\"ds-blurb\">Goes deep on the battery point only.</p><p class=\"ds-parts\">Topic <b>71</b> &nbsp; Title <b>38</b></p></div><span class=\"ds-score\"><b>59</b>Score</span></li></ol></section>",
+      "css": ".ds-block{font-family:'Archivo Variable',ui-sans-serif,system-ui,sans-serif;color:var(--color-ink,#17171a)}.ds-block-bar{display:flex;justify-content:space-between;align-items:baseline;padding:6px 12px;background:var(--color-lib,#2346c8);color:var(--color-paper,#ecebe6);font-size:0.9375rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;font-stretch:85%}.ds-block-bar .ds-nums{font-size:0.8125rem;font-weight:500;text-transform:none;letter-spacing:0;font-variant-numeric:tabular-nums lining-nums}.ds-rows{list-style:none;margin:0;padding:0}.ds-row{display:grid;grid-template-columns:2.25rem 7.5rem 1fr auto;column-gap:12px;padding:12px 4px;border-bottom:1px solid var(--color-rule,#b9b7ae)}.ds-rank{align-self:start;text-align:center;font-size:1.75rem;font-weight:800;line-height:1;font-stretch:62%;font-variant-numeric:tabular-nums lining-nums;padding-top:4px}.ds-pick{background:var(--color-pick,#ffd21f);color:#17171a;padding:4px 0}.ds-thumb{aspect-ratio:16/9;background:var(--color-paper-2,#e2e1da);border:1px solid var(--color-rule,#b9b7ae)}.ds-row-title{margin:0;font-size:1.0625rem;font-weight:700;line-height:1.375;font-stretch:72%}.ds-meta{margin:0;font-size:0.8125rem;color:var(--color-ink-2,#48473f)}.ds-src{color:var(--color-lib,#2346c8);font-weight:500}.ds-blurb{margin:6px 0 0;font-size:0.875rem;line-height:1.375;max-width:70ch}.ds-parts{margin:8px 0 0;font-size:0.6875rem;text-transform:uppercase;letter-spacing:0.06em;font-stretch:85%;color:var(--color-ink-2,#48473f);font-variant-numeric:tabular-nums lining-nums}.ds-parts b{color:var(--color-ink,#17171a)}.ds-score{align-self:start;display:flex;flex-direction:column;align-items:center;justify-content:center;width:56px;height:56px;border:1px solid var(--color-ink,#17171a);font-size:0.6875rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;font-stretch:85%;color:var(--color-ink-2,#48473f)}.ds-score b{font-size:1.5rem;line-height:1;font-stretch:62%;letter-spacing:0;color:var(--color-ink,#17171a);font-variant-numeric:tabular-nums lining-nums}"
+    },
+    {
+      "name": "Section Head",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Condensed heading on the heavy 3px ink rule that opens every section.",
+      "html": "<div class=\"ds-section-head\"><h2>Recent analyses</h2><span>4</span></div>",
+      "css": ".ds-section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;border-top:3px solid var(--color-ink,#17171a);padding:8px 0;font-family:'Archivo Variable',ui-sans-serif,system-ui,sans-serif;color:var(--color-ink,#17171a)}.ds-section-head h2{margin:0;font-size:1.375rem;font-weight:700;line-height:1.25;letter-spacing:-0.01em;font-stretch:72%}.ds-section-head span{font-size:0.8125rem;color:var(--color-ink-2,#48473f);font-variant-numeric:tabular-nums lining-nums}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Listings Page",
+    "overview": "**Creative North Star: \"The Listings Page\"**\n\nThe app is set like the TV listings page of a newspaper. Results are listings, not cards: every match is a numbered line carrying a title, a channel, its numbers and a one-line blurb, printed at newsprint density on a grey sheet and divided by hairline rules. Structure comes from rules and ink, never from floating panels. The page is a working tool scanned often, so density wins over decoration and every number is set to be compared down a column.\n\nThe world has four materials: newsprint ground, near-black ink, 1px hairline rules, and heavy 3px ink rules that open each section. Color is spent sparingly and always means something. Spot yellow marks the pick (rank 1, the active state, selection, the drop target). Each result source owns one ink: the library prints in blue, YouTube in green, from the block's header bar down to the channel name in each row. One variable face, Archivo, does everything by changing width: condensed for listings and headlines, normal width for prose you actually read.\n\nThere is a night edition: the same sheet inverted (dark newsprint, light ink), following the OS unless forced with `data-theme`. It is a full peer of the day edition, not an afterthought. The system rejects the white SaaS dashboard of floating rounded cards with shadows.",
+    "keyCharacteristics": [
+      "Numbered listing rows separated by hairlines; no cards, no shadows, no radius anywhere.",
+      "Heavy 3px ink rule over every section head; a 6px ink rule caps the masthead.",
+      "Spot yellow for the pick only; blue and green key the two result sources.",
+      "One variable sans, Archivo, set condensed for scanning and at normal width for reading.",
+      "Tabular lining numerals for every score, count, date and view figure.",
+      "One authored motion: the ink-roller band that sweeps newly printed rows."
+    ],
+    "rules": [
+      {
+        "name": "The Spot Color Rule",
+        "body": "Spot yellow marks the pick and live state, never decoration. If it is not rank 1, a key selling point, selected, running, a warning or a drop target, it is not yellow.",
+        "section": "colors"
+      },
+      {
+        "name": "The Source Ink Rule",
+        "body": "Library is blue, YouTube is green, everywhere a source is named: block bar, channel or sequence name, counts. Never swap them, never use either for generic emphasis.",
+        "section": "colors"
+      },
+      {
+        "name": "The Semantic Token Rule",
+        "body": "Components use the semantic tokens only (`paper`, `paper-2`, `sheet`, `ink`, `ink-2`, `ink-3`, `rule`, `pick`, `lib`, `yt`, `danger`, `warn` in code), so the night edition flips by redefining tokens, never by per-component overrides. The one exception is the fixed #17171a on spot yellow.",
+        "section": "colors"
+      },
+      {
+        "name": "The Width Means Mode Rule",
+        "body": "Condensed is for scanning (headings, listing titles, numerals, dates); normal width is for reading (overview, blurbs, notices). Never set running prose condensed.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Figures Rule",
+        "body": "Every score, rank, count, date, time and view figure is tabular and lining, so columns of numbers align down a block.",
+        "section": "typography"
+      },
+      {
+        "name": "The Printed Depth Rule",
+        "body": "Hierarchy comes from rule weight (6px masthead, 3px section, 1px ink under labels, 1px hairline between rows) and tone, never from shadow or blur.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** present every result as a numbered listing row on a hairline, using the row grid in Layout.",
+      "**Do** open every section with the 3px ink rule and a condensed heading.",
+      "**Do** key library content in Library Blue and YouTube content in YouTube Green, from header bar to channel name.",
+      "**Do** set every number tabular and lining, and condensed where it is a rank or score.",
+      "**Do** reserve spot yellow for rank 1, selection, live status, warnings and the drop target, with fixed #17171a text on it.",
+      "**Do** keep prose at normal width and under 70ch.",
+      "**Do** define new colors as semantic tokens with a night-edition value, never as per-component literals.",
+      "**Do** honor `prefers-reduced-motion` for any new motion, and keep the ink roller the only authored one."
+    ],
+    "donts": [
+      "**Don't** build cards: no rounded corners, no drop shadows, no floating white panels on a grey page.",
+      "**Don't** use a white page ground; the ground is Newsprint (#ecebe6) in the day edition.",
+      "**Don't** set running prose in the condensed cuts.",
+      "**Don't** use spot yellow, Library Blue or YouTube Green as general decoration or emphasis.",
+      "**Don't** add a second display face; Archivo's width axis carries the whole hierarchy.",
+      "**Don't** add motion that hides or moves content; the roller band moves, the text does not."
+    ]
+  }
+}
